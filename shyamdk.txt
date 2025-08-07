@@ -1,7 +1,11 @@
 
 hello nashik
 good evining
+<<<<<<< HEAD
 hi
 hhhhh
 
+=======
+what are you doing now
+>>>>>>> dev
 
